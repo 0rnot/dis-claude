@@ -149,8 +149,10 @@ Five minutes, assuming you already have Claude Code working.
 ### 1. Install
 
 ```bash
-pip install dis-claude
+pip install git+https://github.com/0rnot/dis-claude
 ```
+
+(A PyPI release is coming; until then, install from the repository.)
 
 You also need `tmux` (`apt install tmux` / `brew install tmux`) and, obviously,
 the `claude` CLI on your `PATH`.

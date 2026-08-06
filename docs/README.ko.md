@@ -150,8 +150,10 @@ Claude Code가 이미 돌아간다면 5분이면 됩니다.
 ### 1. 설치
 
 ```bash
-pip install dis-claude
+pip install git+https://github.com/0rnot/dis-claude
 ```
+
+(PyPI 배포는 준비 중입니다. 그때까지는 저장소에서 설치해 주세요.)
 
 그 외에 `tmux`(`apt install tmux` / `brew install tmux`), 그리고 당연히 `PATH`에 있는
 `claude`가 필요합니다.

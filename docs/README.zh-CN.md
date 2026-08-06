@@ -141,8 +141,10 @@ Claude Code 完全按照你自己启动的方式跑在 `tmux` 里。因此：
 ### 1. 安装
 
 ```bash
-pip install dis-claude
+pip install git+https://github.com/0rnot/dis-claude
 ```
+
+（PyPI 发布正在准备中，在此之前请从仓库安装。）
 
 另外需要 `tmux`（`apt install tmux` / `brew install tmux`），以及 `PATH` 里的
 `claude`。
