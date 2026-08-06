@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: >
+        Describe the situation, not the solution. What did you want to do from
+        your phone that you could not?
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What did you have in mind?
+      description: Optional. A rough shape is fine.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the [comparison section](https://github.com/0rnot/dis-claude#how-this-differs-from-the-other-claude-code--discord-bridges) in case another project already does this well

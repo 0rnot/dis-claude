@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`dis-claude doctor` output"
+      render: text
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Which side looks stuck?
+      description: >
+        Check `~/.dis-claude/queue/outbox`. Files piling up means the bot
+        is not draining them; an empty outbox with nothing in Discord means the
+        hooks are not firing.
+      options:
+        - Outbox is piling up (bot side)
+        - Outbox is empty and nothing arrived (hook side)
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: hooklog
+    attributes:
+      label: "`~/.dis-claude/hook-errors.log`"
+      description: Paste it if it exists. Hooks swallow their exceptions but log them here.
+      render: text
+
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "dis-claude 0.1.0, Python 3.12, discord.py 2.5.2, Ubuntu 24.04"
+    validations:
+      required: true
